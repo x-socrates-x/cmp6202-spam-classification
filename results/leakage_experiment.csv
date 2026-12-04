@@ -1,0 +1,5 @@
+,test_acc,test_acc,test_f1,test_f1,test_rows_seen_in_train,test_rows_seen_in_train
+,mean,std,mean,std,mean,std
+data,,,,,,
+de-duplicated,0.952,0.0095,0.9398,0.0119,0.9,0.8756
+raw (with duplicates),0.9548,0.0037,0.9426,0.0051,103.6,8.3825

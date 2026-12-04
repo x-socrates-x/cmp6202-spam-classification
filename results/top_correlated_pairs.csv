@@ -1,0 +1,16 @@
+level_0,level_1,rho
+word_freq_857,word_freq_415,0.945695639131053
+capital_run_length_average,capital_run_length_longest,0.8555856694263331
+capital_run_length_longest,capital_run_length_total,0.84888539460314
+word_freq_hp,word_freq_hpl,0.7550659960086837
+word_freq_telnet,word_freq_857,0.7199235738232936
+word_freq_650,word_freq_85,0.7090525320608507
+word_freq_telnet,word_freq_415,0.6968739121914623
+word_freq_telnet,word_freq_85,0.6687794271215789
+capital_run_length_average,capital_run_length_total,0.6678662234665335
+word_freq_lab,word_freq_857,0.6357599825598589
+word_freq_labs,word_freq_telnet,0.6227004915873564
+word_freq_650,word_freq_telnet,0.6212335843121414
+word_freq_lab,word_freq_415,0.6101507586117315
+word_freq_857,word_freq_direct,0.6063211056578415
+word_freq_415,word_freq_direct,0.5898317441550233

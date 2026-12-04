@@ -1,0 +1,5 @@
+model,features,accuracy,precision,recall,f1,roc_auc,pr_auc,fpr,FP,FN
+Logistic Regression,all 57 features,0.9359,0.9123,0.9286,0.9204,0.9789,0.9667,0.0593,30,24
+Logistic Regression,47 generic features,0.9335,0.9142,0.9196,0.9169,0.9714,0.9591,0.0573,29,27
+Hist Gradient Boosting,all 57 features,0.9501,0.9349,0.9405,0.9377,0.9897,0.9795,0.0435,22,20
+Hist Gradient Boosting,47 generic features,0.9359,0.9247,0.9137,0.9192,0.9821,0.9722,0.0494,25,29

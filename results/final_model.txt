@@ -1,0 +1,7 @@
+Best model: Hist Gradient Boosting
+Pipeline(steps=[('clf',
+                 HistGradientBoostingClassifier(learning_rate=0.03,
+                                                max_iter=500, max_leaf_nodes=15,
+                                                random_state=42))])
+Tuned threshold: 0.8694
+sklearn 1.9.1, pandas 3.0.5, numpy 2.5.3
