@@ -41,5 +41,3 @@ A full run takes about 4 minutes on a 2-core machine. All randomness is fixed wi
 
 At a threshold of 0.87 (chosen on out-of-fold training predictions), the best model's false-positive rate falls from 4.3% to 1.4%, with 86% recall.
 
-## Use of generative AI
-The code was drafted with help from Claude (Anthropic) and was reviewed, run and checked by the author. See section 1.3 of the report.
